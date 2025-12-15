@@ -1,0 +1,5 @@
+{
+  "name": "SovereignFlow",
+  "description": "The Next Generation Sovereign Transaction Engine. High-performance ISO 20022 parsing and Wasm-based policy enforcement.",
+  "requestFramePermissions": []
+}
